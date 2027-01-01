@@ -71,7 +71,7 @@ const LandingInfoSection = () => {
           >
             {/* 6. Über das Array mappen */}
             {features.map((feature) => (
-              <Grid item xs={12} md={4} key={feature.title}>
+              <Grid size={{ xs: 12, md: 4 }} key={feature.title}>
                 <Paper
                   elevation={3}
                   sx={{
