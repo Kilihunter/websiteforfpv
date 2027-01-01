@@ -409,7 +409,7 @@ export default function GalleryPage() {
         onClose={handleClose}
         fullWidth
         maxWidth={isMobile ? false : "lg"}
-        PaperProps={{ sx: { backgroundColor: "black" } }}
+        slotProps={{ paper: { sx: { backgroundColor: "black" } } }}
       >
         <DialogContent sx={{ position: "relative", p: 0 }}>
           <VideoModalContent video={selectedVideo} handleClose={handleClose} />

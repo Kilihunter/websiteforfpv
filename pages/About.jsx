@@ -48,7 +48,7 @@ function AboutDesktop() {
       <Container maxWidth="lg" sx={{ py: 6 }}>
         {/* Erster Abschnitt: Bild links, Text rechts */}
         <Grid container spacing={4} justifyContent="center" mb={4}>
-          <Grid item xs={12} md={6}>
+          <Grid size={{ xs: 12, md: 6 }}>
             <Box
               sx={{
                 width: '100%',
@@ -182,7 +182,7 @@ function AboutMobile() {
       <Container maxWidth="lg" sx={{ py: { xs: 4, md: 8 } }}>
         {/* Abschnitt 1 */}
         <Grid container spacing={{ xs: 3, md: 5 }} justifyContent="center">
-          <Grid item xs={12} md={10}>
+          <Grid size={{ xs: 12, md: 10 }}>
             <Box
               sx={{
                 p: { xs: 3, md: 5 },
@@ -264,7 +264,7 @@ function AboutMobile() {
           sx={{ mt: { xs: 4, md: 6 } }}
         >
           {/* Bild: auf Mobile oben */}
-          <Grid item xs={12} md={4} order={{ xs: 1, md: 2 }}>
+          <Grid size={{ xs: 12, md: 4 }} order={{ xs: 1, md: 2 }}>
             <Box
               sx={{
                 width: "100%",
@@ -288,7 +288,7 @@ function AboutMobile() {
           </Grid>
 
           {/* Text */}
-          <Grid item xs={12} md={6} order={{ xs: 2, md: 1 }}>
+          <Grid size={{ xs: 12, md: 6 }} order={{ xs: 2, md: 1 }}>
             <Box
               sx={{
                 p: { xs: 3, md: 5 },
